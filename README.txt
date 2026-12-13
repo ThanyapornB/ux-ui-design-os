@@ -1,1 +1,3 @@
-Deploy all files together to an HTTPS static host (e.g. GitHub Pages). On iPhone open the hosted URL in Safari, Share > Add to Home Screen. Open online first to cache. Progress is local to the browser/app; no cloud sync. For local testing: python -m http.server 8000 in this folder.
+UX/UI DESIGN OS — Version 1.0
+Designed & Created by ThanyapornB · AI-assisted development
+Upload all files to the root of the GitHub Pages repository. Enable Pages from main / root. Open HTTPS URL in Safari and Add to Home Screen. Progress is stored locally per browser.

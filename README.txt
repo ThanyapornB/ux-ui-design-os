@@ -1,0 +1,1 @@
+Deploy all files together to an HTTPS static host (e.g. GitHub Pages). On iPhone open the hosted URL in Safari, Share > Add to Home Screen. Open online first to cache. Progress is local to the browser/app; no cloud sync. For local testing: python -m http.server 8000 in this folder.
